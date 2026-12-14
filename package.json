@@ -10,7 +10,7 @@
     "test": "node --test"
   },
   "devDependencies": {
-    "js-yaml": "^4.1.0"
+    "js-yaml": "^4.3.3"
   },
   "repository": {
     "type": "git",
